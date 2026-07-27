@@ -1,0 +1,259 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(
+    135deg,
+    #fdebf2,
+    #fff1f6,
+    #ffe5ee
+    );
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.container{
+
+    width:420px;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(255,120,170,.25);
+
+}
+
+h1{
+
+    font-family:'Pacifico',cursive;
+
+    color:#ff5d8f;
+
+    text-align:center;
+
+    margin-bottom:10px;
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#888;
+
+    margin-bottom:25px;
+}
+
+.input-box{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:25px;
+}
+
+input{
+
+    flex:1;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#fff6fa;
+
+    outline:none;
+
+    font-size:16px;
+}
+
+button{
+
+    width:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#ff7aa2;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    background:#ff5d8f;
+
+    transform:scale(1.08);
+}
+
+.stats{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:20px;
+
+    font-size:14px;
+
+    color:#666;
+}
+
+#taskList{
+
+    list-style:none;
+}
+
+.task{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#fff6fa;
+
+    margin-bottom:12px;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    animation:fade .3s;
+}
+
+.task.completed{
+
+    background:#dff8e9;
+
+    text-decoration:line-through;
+
+    color:gray;
+}
+
+.icons{
+
+    display:flex;
+
+    gap:12px;
+
+    cursor:pointer;
+
+    color:#ff6b91;
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+    
+
+}
+.left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.check{
+
+    width:18px;
+
+    height:18px;
+
+    accent-color:#ff6b9f;
+
+    cursor:pointer;
+
+}
+
+.flower{
+
+    font-size:20px;
+
+}
+
+.text{
+
+    font-size:16px;
+
+    color:#444;
+
+}
+
+.task.completed{
+
+    background:#dff7e7;
+
+}
+
+.task.completed .text{
+
+    text-decoration:line-through;
+
+    color:gray;
+
+}
+
+.delete{
+
+    color:#ff5d8f;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.delete:hover{
+
+    color:red;
+
+    transform:scale(1.2);
+
+}
